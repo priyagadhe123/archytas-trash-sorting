@@ -18,3 +18,6 @@ The camera sends data in JSON format, for example:
 
 ```json
 [{"shape":"square","size":21,"position":{"x":168,"y":110}}]
+
+## Tool Reference
+- Dexter Development Environment (DDE): https://github.com/cfry/dde
